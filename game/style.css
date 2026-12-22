@@ -1,0 +1,28 @@
+/* The Night Archivist — page shell. The whole game is drawn on one canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #0b0e14 radial-gradient(1200px 700px at 50% 38%, #1a2130 0%, #0b0e14 70%);
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#room {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #141a24;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(201, 162, 39, 0.25);
+  cursor: default;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback { display: none; color: #cbbd8f; }
